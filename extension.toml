@@ -3,5 +3,5 @@ name = "Warm Gaze Theme"
 version = "0.1.0"
 schema_version = 1
 authors = ["17shka <17shkaa@gmail.com>"]
-description = "A warm dark theme with zero blue tones, crafted for comfortable coding day and night."
+description = "A warm, dark theme for eye comfort."
 repository = "https://github.com/17shka/zed-theme-warm-gaze"
